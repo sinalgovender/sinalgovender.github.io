@@ -32,115 +32,94 @@
     <p class="byline">[Your name] · PP434 · January 2027</p>
   </header>
 
-  <section id="intro">
-    <p>[Introduction: write this in your own words]</p>
+  <section id="aims">
+    <h2>Aims</h2>
+    <p>[The question, why it matters for policy, and your answer in one or two sentences. Write this yourself]</p>
   </section>
 
   <section id="data">
-    <h2>The data</h2>
-    <p>[Sources, how you accessed them, and tools. Include links to your repository and data sources]</p>
+    <h2>Data</h2>
+    <p>[Sources, how you accessed them, what is missing. Include links to your repository and the data sources]</p>
   </section>
 
-  <!-- COPY THIS WHOLE BLOCK TO ADD A CHART: change the id (chart2, chart3...) in two places -->
+  <section id="tools">
+    <h2>Tools</h2>
+    <p>[Methods and tools, problems you met, and how you solved them]</p>
+  </section>
+
   <section>
-    <h2>[Headline that states the finding of this chart]</h2>
-    <p>[One or two sentences on what the reader should notice]</p>
+    <h2>[Headline: context. How has maternal mortality changed?]</h2>
+    <p>[What the reader should notice]</p>
     <div id="chart1" class="chart"></div>
-    <details>
-      <summary>Notes for replication</summary>
-      <p>[Cleaning choices, data gaps, and how to rerun this chart]</p>
-    </details>
-  </section>
-
-  <section>
-    <h2>[Headline for chart 2]</h2>
-    <p>[What the reader should notice]</p>
     <div id="chart2" class="chart"></div>
-    <details>
-      <summary>Notes for replication</summary>
-      <p>[Notes]</p>
-    </details>
+    <details><summary>Notes for replication</summary><p>[Short notes]</p></details>
   </section>
 
   <section>
-    <h2>[Headline for chart 3]</h2>
+    <h2>[Headline: which way of grouping countries explains the most?]</h2>
     <p>[What the reader should notice]</p>
-    <div id="chart3" class="chart"></div>
-    <details>
-      <summary>Notes for replication</summary>
-      <p>[Notes]</p>
-    </details>
-  </section>
-
-    <section>
-    <h2>[Headline for chart 4]</h2>
-    <p>[What the reader should notice]</p>
-    <div id="chart4" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
+    <div id="chart12" class="chart"></div>
+    <details><summary>Notes for replication</summary><p>[Short notes, including the cluster checks and the random baseline]</p></details>
   </section>
 
   <section>
-    <h2>[Headline for chart 5a]</h2>
+    <h2>[Headline: who beats or misses what their income predicts?]</h2>
     <p>[What the reader should notice]</p>
-    <div id="chart5a" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
+    <div id="chart13" class="chart"></div>
+    <div id="chart14" class="chart"></div>
+    <details><summary>Notes for replication</summary><p>[Short notes, including the straight-line fit and why tiny countries are left out]</p></details>
   </section>
 
   <section>
-    <h2>[Headline for chart 5b]</h2>
+    <h2>[Headline: what goes with the gap?]</h2>
     <p>[What the reader should notice]</p>
-    <div id="chart5b" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
+    <div id="chart15" class="chart"></div>
+    <details><summary>Notes for replication</summary><p>[Short notes, including the different numbers of countries per factor]</p></details>
   </section>
 
   <section>
-    <h2>[Headline for chart 6]</h2>
-    <p>[What the reader should notice]</p>
-    <div id="chart6" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
-  </section>
-
-  <section>
-    <h2>[Headline for chart 7]</h2>
+    <h2>[Headline: South Africa and the choice of benchmark]</h2>
     <p>[What the reader should notice]</p>
     <div id="chart7" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
-  </section>
-
-  <section>
-    <h2>[Headline for chart 8]</h2>
-    <p>[What the reader should notice]</p>
-    <div id="chart8" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
-  </section>
-
-  <section>
-    <h2>[Headline for chart 9]</h2>
-    <p>[What the reader should notice]</p>
     <div id="chart9" class="chart"></div>
-    <details><summary>Notes for replication</summary><p>[Notes]</p></details>
+    <details><summary>Notes for replication</summary><p>[Short notes, including how peers and HIV thresholds are defined]</p></details>
   </section>
-  
-  <section id="conclusion">
-    <h2>Conclusion</h2>
+
+  <section>
+    <h2>[Headline: a possible mechanism]</h2>
+    <p>[What the reader should notice, with careful wording about cause]</p>
+    <div id="chart8" class="chart"></div>
+    <details><summary>Notes for replication</summary><p>[Short notes]</p></details>
+  </section>
+
+  <section>
+    <h2>[Headline: find a country's look-alikes]</h2>
+    <p>[What the reader should notice, and how to use the dropdown and tick boxes]</p>
+    <div id="chart17" class="chart"></div>
+    <details><summary>Notes for replication</summary><p>[Short notes on how peers are chosen and the limits]</p></details>
+  </section>
+
+  <section id="conclusions">
+    <h2>Conclusions</h2>
     <p>[Findings, limitations, and what further work could do]</p>
   </section>
 
   <footer>
-    Data: [sources]. Code and chart files: <a href="https://github.com/sinalgovender/sinalgovender.github.io">repository</a>.
+    Data: [sources]. Code and chart files: <a href="https://github.com/sinalgovender/sinalgovender.github.io">repository</a> ·
+    <a href="https://colab.research.google.com/github/sinalgovender/sinalgovender.github.io/blob/main/maternal_mortality_project.ipynb">open the notebook in Colab</a>.
   </footer>
 
   <script>
     vegaEmbed("#chart1", "chart1_regional_trends.json").catch(console.error);
     vegaEmbed("#chart2", "chart2_world_map.json").catch(console.error);
-    vegaEmbed("#chart3", "chart3_brics_trends.json").catch(console.error);
-        vegaEmbed("#chart4", "chart4_brics_index.json").catch(console.error);
-    vegaEmbed("#chart5a", "chart5a_brics_profiles.json").catch(console.error);
-    vegaEmbed("#chart5b", "chart5b_relative_income.json").catch(console.error);
-    vegaEmbed("#chart6", "chart6_similar_countries.json").catch(console.error);
+    vegaEmbed("#chart12", "chart12_groupings.json").catch(console.error);
+    vegaEmbed("#chart13", "chart13_expected_vs_actual.json").catch(console.error);
+    vegaEmbed("#chart14", "chart14_over_under.json").catch(console.error);
+    vegaEmbed("#chart15", "chart15_gap_factors.json").catch(console.error);
     vegaEmbed("#chart7", "chart7_peer_comparison.json").catch(console.error);
-    vegaEmbed("#chart8", "chart8_hiv_trails.json").catch(console.error);
     vegaEmbed("#chart9", "chart9_hiv_peers.json").catch(console.error);
+    vegaEmbed("#chart8", "chart8_hiv_trails.json").catch(console.error);
+    vegaEmbed("#chart17", "chart17_peer_finder_traits.json").catch(console.error);
   </script>
 </body>
 </html>
