@@ -1,1 +1,36 @@
-
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Jobs in the UK sport sector",
+    "subtitle": "Filled jobs, Sport Satellite Account | Source: DCMS Economic Estimates (2024 provisional)",
+    "anchor": "start",
+    "fontSize": 14,
+    "subtitleFontSize": 12
+  },
+  "width": "container",
+  "height": 250,
+  "data": {
+  "url": "https://raw.githubusercontent.com/sinalgovender/sinalgovender.github.io/refs/heads/main/sport_jobs_uk.csv",
+  "format": {"type": "csv", "parse": {"value": "number"}}
+},
+  "mark": {"type": "line", "point": true, "strokeWidth": 2, "color": "#1f77b4"},
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": "Year",
+      "axis": {"format": "%Y"}
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Filled jobs",
+      "scale": {"zero": false},
+      "axis": {"format": ",.0f"}
+    },
+    "tooltip": [
+      {"field": "date", "type": "temporal", "title": "Year", "format": "%Y"},
+      {"field": "value", "type": "quantitative", "title": "Jobs", "format": ","}
+    ]
+  }
+}
