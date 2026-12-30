@@ -96,6 +96,19 @@
 
     </section>
 
+    <section>
+        <div class="chart-description">
+            <h2>CC2. Building: Employment rate in the UK</h2>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                Share of people aged 16 and over in work in the UK since the early 1970s, from the ONS.
+            </p>
+        </div>
+
+        <!-- This element will contain our vega-lite chart -->
+        <figure id="chart4"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+
+    </section>
+
     <!-- Do you want to add more sections? -->
         <!-- Try copying pasting the section above -->
         <!-- You'll need to change the id of the figure "<figure id="Location2"... -->
@@ -116,6 +129,8 @@
          vegaEmbed('#chart2', "cc1_chart2.json") 
 
          vegaEmbed('#chart3', "cc2_chart1.json") 
+
+         vegaEmbed('#chart4', "cc2_chart2.json") 
         // Do you want to add more graphs?
         // try defining a new variable for figure_2_spec, adding VegaEmbed for Location2, and adding a new section in the HTML
         // e.g. 
